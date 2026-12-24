@@ -1,0 +1,66 @@
+@import "tailwindcss";
+
+@theme {
+  --color-bg-white: #ffffff;
+  --color-surface-arch: #f4f5f7;
+  --color-ink-slate: #0f172a;
+  --color-ink-gray: #475569;
+  --color-accent-sapphire: #1d4ed8;
+  --color-border-hairline: #e2e8f0;
+
+  --font-sans: "Plus Jakarta Sans", "IBM Plex Sans Arabic", system-ui, -apple-system, sans-serif;
+  --font-display: "Cormorant Garamond", "IBM Plex Sans Arabic", Georgia, serif;
+}
+
+:root {
+  color-scheme: light;
+  --bg-white: #ffffff;
+  --surface-arch: #f4f5f7;
+  --ink-slate: #0f172a;
+  --ink-gray: #475569;
+  --accent-sapphire: #1d4ed8;
+  --border-hairline: #e2e8f0;
+}
+
+html {
+  background-color: var(--bg-white);
+  color: var(--ink-slate);
+  font-family: var(--font-sans);
+  scroll-behavior: auto;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+html.lenis,
+html.lenis body {
+  height: auto;
+}
+
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+
+.lenis.lenis-smooth [data-lenis-prevent] {
+  overscroll-behavior: contain;
+}
+
+.lenis.lenis-stopped {
+  overflow: hidden;
+}
+
+.blueprint-grid {
+  background-image:
+    linear-gradient(to right, rgba(29, 78, 216, 0.045) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(29, 78, 216, 0.045) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+
+select option {
+  background-color: #ffffff;
+  color: #0f172a;
+}
+
+/* RTL-ready directional mirroring for geometric arrows */
+[dir="rtl"] .rtl-flip {
+  transform: scaleX(-1);
+}
